@@ -1,0 +1,8 @@
+{
+  "keywordCase": "upper",
+  "dataTypeCase": "upper",
+  "functionCase": "upper",
+  "tabWidth": 2,
+  "useTabs": false,
+  "linesBetweenQueries": 2
+}
